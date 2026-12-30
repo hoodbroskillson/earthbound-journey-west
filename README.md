@@ -18,7 +18,7 @@ python verify.py
 
 Python 3.8 or newer, nothing to install. It decodes the button list and finds the whole show in it, byte for byte. It also checks that nothing is pressed after the last byte, so the show runs by itself.
 
-### 2. The buttons really do it (about 20 minutes)
+### 2. The buttons really do it (about 15 minutes on our PC)
 
 You need:
 
